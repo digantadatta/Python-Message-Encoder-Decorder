@@ -1,0 +1,4 @@
+# This project uses only the Python standard library (tkinter, base64).
+# tkinter ships with the official Python installers for Windows and macOS.
+# On Debian/Ubuntu install it with: sudo apt install python3-tk
+# No third-party packages are required.
