@@ -62,7 +62,8 @@ print(Decode("mykey", token))  # Hello World
 .
 ├── MessageEncodeDecode.py   # Encode/Decode functions and the Tkinter UI
 ├── requirements.txt         # No third-party dependencies
-└── LICENSE
+├── LICENSE
+└── .github/workflows/ci.yml # CI: compile and flake8
 
 ```
 
